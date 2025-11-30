@@ -2,6 +2,8 @@
 
 A personal dashboard to guide applicants through the Bachelor of Computer Science application process at Johannes Kepler University (JKU) Linz.
 
+> **Note:** This checklist is specifically tailored for **applicants from Saudi Arabia** (e.g., legalization process, document requirements). While useful for others, some steps may differ.
+
 ## Features
 
 - **Interactive Checklist**: Track progress across multiple phases (Application, Documents, Move, etc.).
